@@ -1,0 +1,12 @@
+name: 检查 hello.py
+
+on:
+  workflow_dispatch:
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo "你好，我是 GitHub 的机器"
+      - run: python3 --version
+      - run: ls
