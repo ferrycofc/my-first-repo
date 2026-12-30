@@ -26,4 +26,5 @@ if getattr(sys, "frozen", False):
 
 name = input("你叫什么名字？").strip() or "朋友"
 print(f"你好呀，{name}！欢迎你！")
+print(f"很高兴认识你，{name}。")
 input("按回车键退出…")
